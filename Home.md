@@ -1,1 +1,5 @@
-Welcome to the xscr_video wiki!
+## xscr_video wiki
+
+🇺🇸 Help
+
+🇪🇸 Ayuda
